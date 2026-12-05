@@ -2,6 +2,10 @@ import obsidianmd from 'eslint-plugin-obsidianmd';
 import globals from 'globals';
 import { globalIgnores, defineConfig } from 'eslint/config';
 
+const tsconfigRootDir = decodeURIComponent(
+	new URL('.', import.meta.url).pathname,
+).replace(/^\/([A-Za-z]:)/, '$1');
+
 export default defineConfig(
 	globalIgnores([
 		'node_modules',
@@ -23,7 +27,7 @@ export default defineConfig(
 				projectService: {
 					allowDefaultProject: ['eslint.config.mts', 'manifest.json'],
 				},
-				tsconfigRootDir: import.meta.dirname,
+				tsconfigRootDir,
 				extraFileExtensions: ['.json'],
 			},
 		},

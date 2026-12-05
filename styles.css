@@ -1,8 +1,35 @@
-/*
+.ollama-spotlight-container .modal.ollama-spotlight-modal {
+	box-sizing: border-box !important;
+	width: 460px !important;
+	height: 56px !important;
+	min-height: 56px !important;
+	max-height: 56px !important;
+	max-width: calc(100vw - 32px) !important;
+	padding: 0 28px !important;
+	border-radius: 50px !important;
+	background: #333333 !important;
+	border: 1px solid #666666 !important;
+	box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4) !important;
+	display: flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	overflow: hidden !important;
+}
 
-This CSS file will be included with your plugin, and
-available in the app when your plugin is enabled.
-
-If your plugin does not need CSS, delete this file.
-
-*/
+.ollama-spotlight-container
+	.modal.ollama-spotlight-modal
+	input.ollama-spotlight-input {
+	box-sizing: border-box !important;
+	width: 100% !important;
+	height: 100% !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	border: 0 !important;
+	outline: none !important;
+	box-shadow: none !important;
+	background: transparent !important;
+	color: var(--text-normal) !important;
+	font-family: 'Cascadia Code', monospace !important;
+	font-size: 16px !important;
+	line-height: 1 !important;
+}
